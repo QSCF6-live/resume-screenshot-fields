@@ -6,6 +6,12 @@
 
 > Local OCR for Chinese resume screenshots/PDFs on macOS. Extracts six fields into CSV without uploading anything.
 
+> **当前适配范围（2026-12）**
+>
+> - 已支持：BOSS直聘推荐页/沟通列表的简历面板截图；附件简历（图片或PDF）。
+> - 适配中：猎聘、智联招聘、前程无忧、拉勾等其它平台。`generic-resume`版式是实验性的，可用但不保证准确率；未验证的版式会标`needsManual=1`。
+> - 不支持：一图多份简历、手写简历、非中文简历。
+
 ## 为什么做这个
 
 招聘后台的候选人列表只能一张张点开看，复制粘贴到表格既慢又容易错。现有 OCR 工具要么按通用文档识别、字段还要自己写规则，要么把简历传到云端。
