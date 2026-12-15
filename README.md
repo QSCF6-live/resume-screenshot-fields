@@ -136,7 +136,7 @@ node scripts/extract_fields.js --dir fixtures --profile generic-resume
 python3 scripts/score_fields.py --truth truth.csv --pred out/fields.csv
 ```
 
-GitHub Actions只跑JS语法与JSON配置检查；OCR回归依赖macOS Vision，需在本地跑`npm test`。
+GitHub Actions只跑JS语法与JSON配置检查；OCR回归依赖macOS Vision，需在本地跑`npm run selftest`。
 
 核心分层：
 
