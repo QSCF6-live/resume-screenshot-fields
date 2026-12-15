@@ -131,10 +131,12 @@ name,file,age,education,workYears,position,salary,firstJob,confidence,engine,ms,
 ## 开发
 
 ```bash
-node scripts/selftest.js          # 合成数据回归
+node scripts/selftest.js          # 合成数据回归（需macOS与原生组件）
 node scripts/extract_fields.js --dir fixtures --profile generic-resume
 python3 scripts/score_fields.py --truth truth.csv --pred out/fields.csv
 ```
+
+GitHub Actions只跑JS语法与JSON配置检查；OCR回归依赖macOS Vision，需在本地跑`npm test`。
 
 核心分层：
 

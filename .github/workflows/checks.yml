@@ -1,0 +1,24 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: JS语法
+        run: |
+          for f in scripts/*.js assets/ocr-core/*.js; do
+            node --check "$f"
+          done
+      - name: JSON配置
+        run: |
+          for f in profiles/*.json package.json; do
+            node -e "JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'))" "$f"
+          done
