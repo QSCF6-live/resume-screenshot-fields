@@ -133,7 +133,7 @@ python3 scripts/score_fields.py --truth truth.csv --pred out/fields.csv
 核心分层：
 
 - `assets/ocr-core/engines.js`：Vision / PP-OCR 探测与调用。
-- `assets/ocr-core/fields.js`：字段算法（几何+文本规则），由`src/ocr/fields.ts`编译而来。
+- `assets/ocr-core/fields.js`：字段算法（几何+文本规则，可读JS，改完直接生效）。
 - `assets/ocr-core/pipeline.js`：图片/PDF→OCR→字段，双版式兜底。
 - `profiles/`：版式画像。
 
