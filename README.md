@@ -34,7 +34,7 @@
 环境：macOS 12+、Node.js 18+、Xcode Command Line Tools（首次编译原生组件用）。
 
 ```bash
-git clone https://github.com/<your-name>/resume-screenshot-fields.git
+git clone https://github.com/QSCF6-live/resume-screenshot-fields.git
 cd resume-screenshot-fields
 
 # 编译Vision识别与PDF渲染（只需一次；换机器或升级macOS后重跑）
@@ -110,7 +110,7 @@ name,file,age,education,workYears,position,salary,firstJob,confidence,engine,ms,
 - 101/101 成功，年龄/学历/年限/职位/第一段工作填充 101，薪资 92（9 份兼职未填）。
 - 单份中位约 0.8 秒；`--concurrency 4`跑完 101 份约 48 秒。
 - 字段层 0 次云端调用。
-- 12 份人工标注 71 个有效格：Vision 53/71、PP-OCR 68/71、双引擎合并 70/71，修掉两处真实 bug 后 71/71。
+- 12 份人工标注 71 个有效格：Vision 53/71、PP-OCR 68/71、双引擎合并 70/71；修掉两处真实 bug 后语义 71/71（逐字 70/71，1 处仅分隔符差异）。
 
 这些数字只代表字段层抽取，不代表简历内容判断。
 
