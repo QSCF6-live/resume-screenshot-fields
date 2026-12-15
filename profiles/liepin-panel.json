@@ -1,0 +1,21 @@
+{
+  "id": "liepin-panel",
+  "status": "experimental",
+  "validated": false,
+  "source": "public-web-screenshots-2026-12",
+  "description": "猎聘候选人面板占位画像：按公开网页截图起草，未用当前版本真实样本验证；抽不全时会标needsManual，不硬猜。",
+  "expectationLabels": ["求职期望", "期望职位", "意向岗位", "应聘岗位"],
+  "sections": [
+    "工作经历",
+    "教育经历",
+    "项目经历",
+    "项目经验",
+    "个人优势",
+    "自我评价",
+    "工作职责",
+    "目前公司",
+    "联系方式",
+    "个人信息",
+    "查看全部"
+  ]
+}

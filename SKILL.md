@@ -10,7 +10,7 @@ description: 把简历截图或PDF批量转成结构化字段（年龄/学历/�
 > **当前适配范围（2026-12）**
 >
 > - 已支持：BOSS直聘推荐页/沟通列表的简历面板截图；附件简历（图片或PDF）。
-> - 适配中：猎聘、智联招聘、前程无忧、拉勾等其它平台。`generic-resume`版式是实验性的，可用但不保证准确率；未验证的版式会标`needsManual=1`。
+> - 占位适配：`liepin-panel`、`zhilian-panel`按公开网页截图起草，未用真实样本验证；前程无忧、拉勾等尚未建画像。`generic-resume`为实验性通用版式；未验证版式会标`needsManual=1`。
 > - 不支持：一图多份简历、手写简历、非中文简历。
 
 ## 环境
@@ -48,7 +48,7 @@ node scripts/extract_fields.js --dir ./pdfs --profile generic-resume
 |---|---|
 | `--dir` / `--files` | 输入目录，或逗号分隔的文件列表 |
 | `--out` | 输出目录，默认输入目录下`ocr-out` |
-| `--profile` | `auto`（默认，先boss-panel再generic兜底）/`boss-panel`/`generic-resume`/自定义JSON路径 |
+| `--profile` | `auto`（默认，先boss-panel再generic兜底）/`boss-panel`/`generic-resume`/`liepin-panel`/`zhilian-panel`/自定义JSON路径；后两个为未验证占位画像 |
 | `--limit` | 只跑前N张，用于试跑 |
 | `--concurrency` | 并发数，默认4 |
 | `--resume` | 跳过输出目录里已成功的文件，断点续跑 |
@@ -76,7 +76,7 @@ node scripts/extract_fields.js --dir ./pdfs --profile generic-resume
 - `expectationLabels`：期望职位所在的标题叫法。
 - `sections`：正文区块标题，用于截断期望行，防止把「工作经历」第一条读成期望职位。
 
-新平台只要加一个JSON，用`--profile ./my-layout.json`即可。未知版式先用`generic-resume`，仍抽不出会标`needsManual=1`，交人工或上层模型处理，不硬猜。
+新平台只要加一个JSON，用`--profile ./my-layout.json`即可。未知版式先用`generic-resume`，仍抽不出会标`needsManual=1`，交人工或上层模型处理，不硬猜。猎聘/智联占位画像的观察记录见`docs/platform-reference.md`，未校准前不要当作已支持平台。
 
 ## 可靠性与边界
 

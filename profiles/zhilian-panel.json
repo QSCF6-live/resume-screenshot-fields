@@ -1,0 +1,22 @@
+{
+  "id": "zhilian-panel",
+  "status": "experimental",
+  "validated": false,
+  "source": "public-web-screenshots-2026-12",
+  "description": "智联招聘候选人面板占位画像：按公开网页截图起草，未用当前版本真实样本验证；抽不全时会标needsManual，不硬猜。",
+  "expectationLabels": ["求职意向", "期望职位", "期望岗位", "意向岗位", "应聘岗位", "应聘职位", "求职岗位"],
+  "sections": [
+    "工作经历",
+    "工作履历",
+    "教育经历",
+    "教育背景",
+    "项目经历",
+    "项目经验",
+    "实习经历",
+    "自我评价",
+    "技能证书",
+    "培训经历",
+    "基本信息",
+    "查看全部"
+  ]
+}

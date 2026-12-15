@@ -9,7 +9,7 @@
 > **当前适配范围（2026-12）**
 >
 > - 已支持：BOSS直聘推荐页/沟通列表的简历面板截图；附件简历（图片或PDF）。
-> - 适配中：猎聘、智联招聘、前程无忧、拉勾等其它平台。`generic-resume`版式是实验性的，可用但不保证准确率；未验证的版式会标`needsManual=1`。
+> - 占位适配：`liepin-panel`、`zhilian-panel`按公开网页截图起草，未用当前版本真实样本验证；前程无忧、拉勾等尚未建画像。`generic-resume`为实验性通用版式；未验证版式会标`needsManual=1`。
 > - 不支持：一图多份简历、手写简历、非中文简历。
 
 ## 为什么做这个
@@ -63,7 +63,7 @@ node scripts/extract_fields.js --dir ./pdfs --profile generic-resume
 |---|---|---|
 | `--dir` / `--files` | — | 输入目录，或逗号分隔的文件列表 |
 | `--out` | 输入目录下`ocr-out` | 输出目录 |
-| `--profile` | `auto` | `auto`/`boss-panel`/`generic-resume`/自定义JSON |
+| `--profile` | `auto` | `auto`/`boss-panel`/`generic-resume`/`liepin-panel`/`zhilian-panel`/自定义JSON；后两个为未验证占位画像 |
 | `--limit` | 全部 | 只跑前N份，试跑用 |
 | `--concurrency` | `4` | 并发数 |
 | `--resume` | 关 | 跳过已成功文件，断点续跑 |
@@ -102,6 +102,8 @@ name,file,age,education,workYears,position,salary,firstJob,confidence,engine,ms,
 - `sections`：正文区块标题，用于截断期望行，防止把工作经历第一条读成期望职位。
 
 新平台先复制`profiles/generic-resume.json`改字段，用`--profile ./my-layout.json`跑。未知版式先跑`auto`，抽不出会标`needsManual=1`，不硬猜。
+
+`liepin-panel`、`zhilian-panel`目前只是按公开截图起草的占位画像，观察记录和待验证清单见`docs/platform-reference.md`；拿到真实样本校准前，不要把这两个平台当作已支持。
 
 ## 实测
 

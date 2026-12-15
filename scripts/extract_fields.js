@@ -3,7 +3,7 @@
  * 批量把简历截图/PDF抽成结构化字段（通用版，不依赖筛选程序）。
  *
  * 用法:
- *   node extract_fields.js --dir <目录> [--out <目录>] [--profile auto|boss-panel|generic-resume|<json>]
+ *   node extract_fields.js --dir <目录> [--out <目录>] [--profile auto|boss-panel|generic-resume|liepin-panel|zhilian-panel|<json>]
  *                          [--limit N] [--concurrency 4] [--resume] [--baseline base.csv] [--redact]
  *
  * 输出（默认 <目录>/ocr-out）:
@@ -27,7 +27,7 @@ const flag = (name) => process.argv.includes(`--${name}`);
 const dir = arg('dir');
 const listArg = arg('files');
 if (!dir && !listArg) {
-  console.error('用法: node extract_fields.js --dir <目录> [--out <目录>] [--profile auto|boss-panel|generic-resume|xx.json] [--limit N] [--concurrency 4] [--resume] [--baseline x.csv] [--redact]');
+  console.error('用法: node extract_fields.js --dir <目录> [--out <目录>] [--profile auto|boss-panel|generic-resume|liepin-panel|zhilian-panel|xx.json] [--limit N] [--concurrency 4] [--resume] [--baseline x.csv] [--redact]');
   process.exit(1);
 }
 const outDir = arg('out', dir ? path.join(dir, 'ocr-out') : path.join(process.cwd(), 'ocr-out'));
