@@ -1,0 +1,12 @@
+{
+  "name": "resume-screenshot-fields",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local OCR for Chinese resume screenshots/PDFs on macOS, six structured fields.",
+  "license": "MIT",
+  "scripts": {
+    "build:native": "bash scripts/build_native.sh",
+    "selftest": "node scripts/selftest.js",
+    "demo": "node scripts/extract_fields.js --dir fixtures --profile generic-resume --out out"
+  }
+}

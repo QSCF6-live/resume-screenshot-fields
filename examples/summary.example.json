@@ -1,0 +1,26 @@
+{
+  "total": 1,
+  "ok": 1,
+  "failed": 0,
+  "skipped": 0,
+  "needsManual": 0,
+  "profile": "generic-resume",
+  "redacted": false,
+  "fill": {
+    "age": 1,
+    "education": 1,
+    "workYears": 1,
+    "position": 1,
+    "salary": 1,
+    "firstJob": 1
+  },
+  "engines": {
+    "macos-vision": 1
+  },
+  "ms": {
+    "median": 844,
+    "p90": 844
+  },
+  "elapsedSec": 1,
+  "failures": []
+}
